@@ -1,0 +1,16 @@
+{
+  "name": "bacatulis-ceria",
+  "version": "1.4.0",
+  "description": "PWA permainan membaca (HIS) & menulis (HIT) suku kata Bahasa Melayu untuk murid pemulihan tahap awal. Ada level-lock, sync data luar, rekod markah, sijil PDF automatik (Drive+emel) ke Google Sheets/Drive.",
+  "private": true,
+  "scripts": {
+    "test": "node test/playthrough.test.js && node test/sync.test.js && node test/gas-parsing.test.js && node test/certificate.test.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["pwa", "bahasa-melayu", "pemulihan", "linus", "phonics"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
